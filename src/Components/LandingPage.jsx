@@ -17,7 +17,7 @@ function LandingPage() {
           </p>
           {/* CTA area */}
           <div className="cta-container">
-            <input 
+            <input git add
               type="text" 
               className="cta-input" 
               placeholder="Enter your destination or tracking ID" 

@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Package, Truck, MapPin } from 'lucide-react';
 import '../Styles/TrackingPage.css';
-import ChatBox from './ChatBox'; 
-import '../Styles/ChatBox.css'; 
+
+
 
 const TrackingPage = () => {
     const [activeBox, setActiveBox] = useState(null);
@@ -74,13 +74,11 @@ const TrackingPage = () => {
                         <div className="progress-bar"></div>
                     </div>
 
-                    {/* 💬 Chat Section */}
-                    <div className="chat-section-wrapper">
-                        <ChatBox driverId={driverId} managerId={managerId} />
+                
                     </div>
                 </div>
             </div>
-        </div>
+        
     );
 };
 

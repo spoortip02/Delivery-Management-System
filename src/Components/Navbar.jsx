@@ -14,6 +14,8 @@ const Navbar = () => {
           <li><Link to="/tracking">Tracking</Link></li>
           <li><Link to="/login">Login</Link></li>
           <li><Link to="/register">Register</Link></li>
+          <li><Link to="/profile">Profile</Link></li>
+
           {/* Removed the Landing link as requested */}
         </ul>
         <div className="hamburger" onClick={() => setIsOpen(!isOpen)}>
